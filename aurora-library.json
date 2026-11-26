@@ -1,0 +1,51 @@
+{
+  "name": "MAPRL — Remote Songs Library",
+  "description": "Biblioteca musical remota do repositório MAPRL.",
+  "version": "1.0",
+  "tracks": [
+    {
+      "id": "track-01",
+      "title": "Nowhere Man (Remastered 2009)",
+      "artist": "The Beatles",
+      "album": "",
+      "genre": "",
+      "year": null,
+      "durationMs": null,
+      "audioUrl": "Nowhere Man (Remastered 2009).opus",
+      "coverUrl": ""
+    },
+    {
+      "id": "track-02",
+      "title": "Eleanor Rigby (From Yellow Submarine)",
+      "artist": "The Beatles",
+      "album": "",
+      "genre": "",
+      "year": null,
+      "durationMs": null,
+      "audioUrl": "The Beatles - The Beatles - Eleanor Rigby (From ＂Yellow Submarine＂) [Official Music Video].opus",
+      "coverUrl": ""
+    },
+    {
+      "id": "track-03",
+      "title": "Yellow Submarine",
+      "artist": "The Beatles",
+      "album": "",
+      "genre": "",
+      "year": null,
+      "durationMs": null,
+      "audioUrl": "The Beatles - Yellow Submarine.opus",
+      "coverUrl": ""
+    },
+    {
+      "id": "track-04",
+      "title": "Índios",
+      "artist": "",
+      "album": "",
+      "genre": "",
+      "year": null,
+      "durationMs": null,
+      "audioUrl": "Índios.opus",
+      "coverUrl": ""
+    }
+  ]
+}
